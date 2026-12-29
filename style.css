@@ -1,0 +1,24 @@
+body {
+    font-family: Arial;
+    background-color: #f0f4ff;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.event {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
