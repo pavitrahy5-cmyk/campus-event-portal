@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Event & Club Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Campus Event & Club Portal</h1>
+
+<h2>Upcoming Events</h2>
+
+<div class="event">
+    <h3>College Fest</h3>
+    <p>Join our annual college fest.</p>
+</div>
+
+<div class="event">
+    <h3>Coding Workshop</h3>
+    <p>Learn new programming skills.</p>
+</div>
+
+<div class="event">
+    <h3>Dance Club</h3>
+    <p>Join our college dance club.</p>
+</div>
+
+<h2>Student Registration Form</h2>
+
+<form id="registrationForm">
+
+    <input type="text" id="name"
+    placeholder="Enter your name" required>
+
+    <input type="email" id="email"
+    placeholder="Enter your email" required>
+
+    <select id="department" required>
+        <option value="">Select Department</option>
+        <option>CSE</option>
+        <option>ISE</option>
+        <option>ECE</option>
+        <option>ME</option>
+        <option>Civil</option>
+    </select>
+
+    <select id="event" required>
+        <option value="">Select Event</option>
+        <option>College Fest</option>
+        <option>Coding Workshop</option>
+        <option>Dance Club</option>
+    </select>
+
+    <button type="submit">Submit Registration</button>
+
+</form>
+
+<h2>Registered Students List</h2>
+
+<div class="event">
+    <h3>College Fest Students</h3>
+    <ul id="collegeFestList"></ul>
+</div>
+
+<div class="event">
+    <h3>Coding Workshop Students</h3>
+    <ul id="codingList"></ul>
+</div>
+
+<div class="event">
+    <h3>Dance Club Students</h3>
+    <ul id="danceList"></ul>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
