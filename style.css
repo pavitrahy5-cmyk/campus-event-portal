@@ -1,24 +1,39 @@
 body {
-    font-family: Arial;
-    background-color: #f0f4ff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
     text-align: center;
+    color: #2d3748;
 }
 
 h1 {
-    color: darkblue;
+    color: #4c1d95; /* Deep purple instead of plain darkblue */
 }
 
 .event {
-    background-color: white;
-    margin: 20px;
-    padding: 20px;
-    border-radius: 10px;
+    background-color: #ffffff;
+    margin: 20px auto;
+    max-width: 500px;
+    padding: 25px;
+    border-radius: 14px;
+    border-top: 5px solid #ff6b6b; /* Nice coral pop of colour */
+    box-shadow: 0 8px 20px rgba(76, 29, 149, 0.12);
 }
 
 button {
-    background-color: blue;
+    background-color: #ff6b6b;
     color: white;
-    padding: 10px;
+    padding: 12px 24px;
     border: none;
-    border-radius: 5px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: #ee5253;
+    transform: translateY(-2px);
 }
